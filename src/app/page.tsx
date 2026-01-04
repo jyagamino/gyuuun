@@ -35,7 +35,7 @@ export default function Home() {
             
             <div className="space-y-2">
               <h1 className="text-4xl font-black tracking-tighter bg-gradient-to-r from-primary to-emerald-600 bg-clip-text text-transparent">
-                Macro Zoom
+                Gyuuun!!
               </h1>
               <p className="text-muted-foreground text-lg font-medium">これ何でしょう？</p>
             </div>

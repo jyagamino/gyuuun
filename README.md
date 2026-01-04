@@ -1,36 +1,37 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Gyuuun!! (これ何でしょう？)
 
-## Getting Started
+このプロジェクトは [Next.js](https://nextjs.org) で作成された「これ何でしょう？」パーティーゲームです。
+スマートフォンの画像をアップロードし、超拡大した一部分を見せて、他の人に当ててもらうゲームです。
 
-First, run the development server:
+## 技術スタック
+
+- **Framework:** Next.js (App Router)
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS
+- **UI Components:** shadcn/ui
+- **Icons:** Lucide React
+- **Animation:** Framer Motion
+- **Image Handling:** react-easy-crop
+
+## 始め方
+
+開発サーバーを起動します：
 
 ```bash
 npm run dev
-# or
+# または
 yarn dev
-# or
+# または
 pnpm dev
-# or
+# または
 bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+ブラウザで [http://localhost:3000](http://localhost:3000) を開いて結果を確認してください。
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 使い方
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. **Home:** ゲームを開始します。
+2. **Setup (出題):** 画像をアップロードし、ピンチ・ドラッグ操作で「正解に見せたい部分」を超拡大してセットします。
+3. **Game (回答):** 回答者にスマホを渡します。画面には超拡大された部分だけが表示されています。
+4. **Reveal (正解発表):** 「正解を見る」ボタンを押すと、アニメーション付きで元の画像に戻り、正解が表示されます。

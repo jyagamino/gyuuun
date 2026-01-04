@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Macro Zoom Quiz",
+  title: "Gyuuun!!",
   description: "A party game to guess zoomed images",
 };
 
